@@ -1,0 +1,1 @@
+EMAIL = "noreply.codingtatva@gmail.com"
